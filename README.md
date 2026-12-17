@@ -1,7 +1,7 @@
 <table>
 <tr>
 <td width="48%">
-[![Terminal Stats](https://github-readme-insight-terminal-ascii.vercel.app/svg?user=taiyidu&theme=mac)](https://github.com/taiyidu)
+<img src="./assets/portrait.svg" alt="ascii portrait" width="100%">
 
 </td>
 <td width="52%">
