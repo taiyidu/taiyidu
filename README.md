@@ -1,16 +1,31 @@
-## Hi there 👋
+<table>
+<tr>
+<td width="48%">
+[![Terminal Stats](https://github-readme-insight-terminal-ascii.vercel.app/svg?user=taiyidu&theme=mac)](https://github.com/taiyidu)
+</td>
+<td width="52%">
 
-<!--
-**taiyidu/taiyidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Hi, I'm taiyidu
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Java Backend | Software Engineering | Hobby Project Developer
+
+</div>
+
+```bash
+$ whoami
+> Xi'an Peihua University · Software Engineering
+
+$ cat stack.txt
+> Java · Spring Cloud Alibaba · MyBatis-Plus
+> Redis · MySQL · Docker · Vue2 · Nginx
+
+$ ls projects
+> library-microservice
+> wenku8-flutter
+> openisle-search
+
+$ cat contact.txt
+> GitHub: github.com/taiyidu
+> Email: zhanglinwen2007@gmail.com
