@@ -23,9 +23,8 @@ $ cat stack.txt
 > Redis · MySQL · Docker · Vue2 · Nginx
 
 $ ls projects
-> library-microservice
-> wenku8-flutter
-> openisle-search
+> gongsheng
+> tamako
 
 $ cat contact.txt
 > GitHub: github.com/taiyidu
