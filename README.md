@@ -2,6 +2,7 @@
 <tr>
 <td width="48%">
 [![Terminal Stats](https://github-readme-insight-terminal-ascii.vercel.app/svg?user=taiyidu&theme=mac)](https://github.com/taiyidu)
+
 </td>
 <td width="52%">
 
